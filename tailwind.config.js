@@ -15,8 +15,8 @@ export default {
         ink: "#052016",
       },
       fontFamily: {
-        display: ["Hanken Grotesk", "Inter", "system-ui", "sans-serif"],
-        body: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"],
+        display: ["Be Vietnam Pro", "system-ui", "sans-serif"],
+        body: ["Be Vietnam Pro", "system-ui", "sans-serif"],
       },
       boxShadow: {
         soft: "0 18px 60px -28px rgba(15, 82, 56, 0.32)",
